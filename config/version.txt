@@ -1,0 +1,3 @@
+VERSION=1.2.0
+RELEASE_DATE=2026-05-20
+SCRIPTS=sistema.sh,gestion-usuarios.sh,fix-log-perms.sh
